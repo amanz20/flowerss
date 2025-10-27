@@ -1,0 +1,179 @@
+@import url(https://www.creativefabrica.com/fonts/?utm_source=bing&utm_medium=paid_search&utm_campaign=Fonts_ww_de_subscription_tcpa=40_search-new&utm_term=download%20fonts&gclid=&utm_reftag=&msclkid=a628cc5ce747149a3018ab1ed249a9db&utm_content=download%20fonts_en_broad);
+
+
+
+header{
+    height: 100vh;
+    background-color: rgb(238, 250, 250);
+    background-image: linear-gradient(#000000,transparent),url(صورة2.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.navber{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.logo{
+    font-size: 44px;
+    color: #ffffff;
+   
+}
+
+.nav{
+    display: flex;
+    list-style: none;
+}
+
+.nav li a{
+    text-decoration: none;
+    margin: 10px;
+    padding: 10px;
+    font-size: 20px;
+    color: beige;
+    font-weight: 600;
+    border: 1px 
+}
+
+.nav li a:hover{
+    color: #3d2727;
+    transition: .5s;
+}
+
+.social_media{
+    display: flex;
+    list-style: none;
+}
+
+.social_media li a{
+    margin: 10px;
+    padding: 10px;
+    color: aliceblue;
+    font-size: 20px;
+}
+
+.content{  
+      height: 80vh;
+      display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+  }
+  
+  *.content h2{
+      font-size: 70px;
+      color: rgb(250, 250, 250);
+  }
+  
+  .content p{
+      width: 70%;
+   padding: 30px;
+   font-size: 20px;
+   background-color: rgb(147, 125, 143);
+  }
+  
+  .content p span{
+      color: #fff0f0;
+      font-size: 22px;
+      font-weight: 700;
+  }
+  
+  .content a{
+      text-decoration: none;
+      border: 1px solid #000000;
+      color: #ffffff;
+      padding: 15px 20px;
+      border-radius: 15px;
+  }
+  
+  .content a:hover{
+      background-color: black;
+      transition: .8s;
+  }
+
+  .about{
+    height: 30vh;
+    background-color: rgb(158, 158, 158);
+    text-align: center;
+   padding: 30px;
+}
+
+.apout h2{
+    color: #ffffff;
+    font-size: 40px;
+}
+
+.apout p{
+    font-size: 20px;
+    color: #ffffff;
+    padding-top: 60px;
+    margin-bottom: 30px;
+}
+
+.vision{
+    display: flex;
+    height: 80vh; width: 200;
+    background-color: #6f4070;
+}
+
+.vision .img{
+    width: 50%;
+}
+
+.vision .text{
+    width: 50%;
+    padding: 10px;
+}
+
+.vision .text h4{
+    font-size: 40px;
+    padding-bottom: 10px;
+    color: #fff0f0;
+    text-align: center;
+}
+
+
+
+.vision .img img{
+    width: 27pc;
+}
+
+.vision .text p{
+    padding-bottom: 35px;
+    color: #fff0f0;
+    text-align: center;
+}
+
+
+
+.vision .text a{
+    border: 1px solid #000000;
+    color: #ffffff;
+    padding: 15px 30px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.vision .text a:hover{
+    background-color: black;
+      transition: .8s;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
